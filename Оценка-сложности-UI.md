@@ -75,7 +75,7 @@
 Сортировка по грядке.  
 
 # Упрощенный макет
-
+![click](https://github.com/moevm/adfmp1h25-garden/blob/main/assets/new.png) 
 
 # Аналог - Veggie Garden Planner (https://www.smartgardener.com/)  
 Возможности:  
